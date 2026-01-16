@@ -1,0 +1,25 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+<div>
+    <a id="id_login_link" href="{% url 'login' %}">Login</a>
+</div>
+{% endblock %}
+
+{% block page_name %}Complete User Profile{% endblock %}
+
+{% block content %}
+<div class="profile-completion-container">
+    <h2>Complete Your Profile</h2>
+    <p>Please provide your information to complete your profile.</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <table>
+            {{ form.as_table }}
+        </table>
+
+        <button id="id_save_profile_button" type="submit">Save Profile</button>
+    </form>
+</div>
+{% endblock %}

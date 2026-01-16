@@ -1,0 +1,87 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+    <div>
+        <a id="id_back_link" href="{% url 'main_menu' %}">Main Menu</a>
+        <a id="id_nav_profile" href="{% url 'view_profile' %}">My Profile</a>
+        <a id="id_nav_logout">Logout</a>
+    </div>
+{% endblock %}
+
+{% block page_name %}Create New Flight or Add Flight Leg:{% endblock %}
+
+{% block content %}
+<form method="post">
+    {% csrf_token %}
+    
+    <div id="flight_create_container" class="form-container">
+        <!-- Flight Information Section (Left side) -->
+        <div class="form-left">
+            <fieldset>
+                <legend>Flight Details</legend>
+                
+                <label for="flt_id">Flight ID:</label>
+                <input type="text" id="flt_id" name="flt_id" required><br>
+                
+                <label for="flt_date">Flight Date:</label>
+                <input type="date" id="flt_date" name="flt_date" required><br>
+                
+                <label for="flt_start">Flight Start Time:</label>
+                <input type="time" id="flt_start" name="flt_start" required><br>
+                
+                <label for="flt_end">Flight End Time:</label>
+                <input type="time" id="flt_end" name="flt_end" required><br>
+                
+                <label for="flt_hrs">Flight Duration (hours):</label>
+                <input type="number" id="flt_hrs" name="flt_hrs" step="0.01" required><br>
+                
+                <label for="mission">Mission Type:</label>
+                <select id="mission" name="mission" required>
+                    <option value="1">Mission 1</option>
+                    <option value="2">Mission 2</option>
+                    <option value="3">Mission 3</option>
+                </select><br>
+            </fieldset>
+        </div>
+
+        <!-- Flight Leg Information Section (Right side) -->
+        <div class="form-right">
+            <fieldset>
+                <legend>Flight Leg Details</legend>
+
+                <label for="leg_num">Leg Number:</label>
+                <input type="number" id="leg_num" name="leg_num" required><br>
+
+                <label for="ser_num">Aircraft Serial Number:</label>
+                <input type="text" id="ser_num" name="ser_num" required><br>
+
+                <label for="acft_mds">Aircraft Model Designation:</label>
+                <input type="text" id="acft_mds" name="acft_mds" required><br>
+
+                <label for="acft_org">Aircraft Organization/Owner:</label>
+                <input type="text" id="acft_org" name="acft_org" required><br>
+
+                <label for="dep_airfield">Departure Airfield:</label>
+                <input type="text" id="dep_airfield" name="dep_airfield" required><br>
+
+                <label for="arr_airfield">Arrival Airfield:</label>
+                <input type="text" id="arr_airfield" name="arr_airfield" required><br>
+
+                <label for="condition">Flight Condition:</label>
+                <input type="text" id="condition" name="condition"><br>
+
+                <label for="condition_hrs">Condition Hours:</label>
+                <input type="number" id="condition_hrs" name="condition_hrs" step="0.01"><br>
+
+                <label for="duty">Duty Assigned:</label>
+                <input type="text" id="duty" name="duty" required><br>
+
+                <label for="seat">Seat Occupied:</label>
+                <input type="text" id="seat" name="seat" required><br>
+            </fieldset>
+        </div>
+    </div>
+
+    <button type="submit">Submit Flight</button>
+</form>
+{% endblock %}

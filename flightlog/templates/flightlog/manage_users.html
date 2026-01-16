@@ -1,0 +1,39 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+<div>
+    <a id="id_nav_profile" href="{% url 'view_profile' %}">My Profile</a>
+    <a id="id_nav_logout">Logout</a>
+</div>
+{% endblock %}
+
+{% block page_name %}Manage Users{% endblock %}
+
+{% block content %}
+<div class="manage-users-container">
+    <h2>User Management</h2>
+
+    <table class="user-table">
+        <thead>
+            <tr>
+                <th>Username</th>
+                <th>DODID</th>
+                <th>Current Role</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for user in users %}
+            <tr>
+                <td>{{ user.username }}</td>
+                <td>{{ user.profile.dodid }}</td>
+                <td>{{ user.profile.get_role_display }}</td>
+                <td>
+                    <a href="{% url 'change_role' user.id %}">Change Role</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

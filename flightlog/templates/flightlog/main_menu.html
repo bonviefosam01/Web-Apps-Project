@@ -1,0 +1,60 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+<div>
+    <a id="id_nav_profile" href="{% url 'view_profile' %}">My Profile</a>
+    {% if user.profile.role == 'admin' %}
+    <a id="id_nav_manage_users" href="{% url 'manage_users' %}">Manage Users</a>
+    {% endif %}
+    <a id="id_nav_logout" href="{% url 'logout' %}">Logout</a>
+</div>
+{% endblock %}
+
+{% block page_name %}Main Menu{% endblock %}
+
+{% block content %}
+<h2>Flight Logging Actions</h2>
+
+<!-- Create New Flight Log -->
+<form method="get" action="{% url 'create_flight' %}">
+    <button id="create_flight_button" type="submit">Create New Flight Log</button>
+</form>
+
+<!-- Add Leg to Existing Flight -->
+<form method="post">
+    {% csrf_token %}
+    <label for="flight_number">Add Leg by Flight Number:</label>
+    <input type="text" id="flight_number" name="flight_number" required>
+    <button id="add_leg_button" type="submit">Add Leg</button>
+</form>
+
+<!-- Delete Flight -->
+<form method="post">
+    {% csrf_token %}
+    <label for="delete_flight_number">Delete Flight Number:</label>
+    <input type="text" id="delete_flight_number" name="delete_flight_number" required>
+    <button id="delete_flight_button" type="submit">Delete Flight</button>
+</form>
+
+<h2>Flight Analysis Actions</h2>
+
+<!-- View Analytic Dashboard -->
+
+<form method="get" action="{% url 'export_options' %}">
+    <button id="report_button" type="submit">Export Flight Logs</button>
+</form>
+
+<form method="get" action="{% url 'dashboard_view' %}">
+    <button id="dashboard_button" type="submit">View Analytic Dashboard</button>
+</form>
+
+<h2>Flight Evaluation Actions</h2>
+
+<form method="get" action="{% url 'create_eval' %}">
+    <button id="eval_button" type="submit">Submit New Evaluation</button>
+</form>
+
+<form method="get" action="{% url 'create_performance_review' %}">
+    <button id="performance_button" type="submit">Generate Performance Review</button>
+</form>
+{% endblock %}

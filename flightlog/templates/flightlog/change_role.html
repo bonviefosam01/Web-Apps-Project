@@ -1,0 +1,35 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+<div>
+    <a id="id_nav_profile" href="{% url 'view_profile' %}">My Profile</a>
+    <a id="id_nav_users" href="{% url 'manage_users' %}">Manage Users</a>
+    <a id="id_nav_logout">Logout</a>
+</div>
+{% endblock %}
+
+{% block page_name %}Change User Role{% endblock %}
+
+{% block content %}
+<div class="change-role-container">
+    <h2>Change Role for {{ user.username }}</h2>
+    <p>Current role: {{ user.profile.get_role_display }}</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <div class="form-group">
+            <label for="role">Select new role:</label>
+            <select name="role" id="role">
+                {% for role in role_choices %}
+                <option value="{{ role.value }}" {% if role.selected %}selected{% endif %}>
+                    {{ role.display }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <button type="submit" id="id_submit_role">Update Role</button>
+        <a href="{% url 'manage_users' %}" id="id_cancel">Cancel</a>
+    </form>
+</div>
+{% endblock %}

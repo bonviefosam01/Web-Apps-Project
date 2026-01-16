@@ -1,0 +1,32 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+    <div>
+        <a id="id_back_link" href="{% url 'main_menu' %}">Main Menu</a>
+        <a id="id_nav_profile" href="{% url 'view_profile' %}">My Profile</a>
+        <a id="id_nav_logout">Logout</a>
+    </div>
+{% endblock %}
+
+{% block page_name %}View and Edit Profile{% endblock %}
+
+{% block content %}
+<form method="POST">
+    {% csrf_token %}
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="rank">Rank:</label>
+    <select id="rank" name="rank" required>
+        <option value="">Select Rank</option>
+    </select>
+
+    <label for="contact">Contact Details:</label>
+    <input type="text" id="contact" name="contact" placeholder="Phone or Email" required>
+
+    <label for="unit">Unit Assignment:</label>
+    <input type="text" id="unit" name="unit" required>
+
+    <button type="submit" id="save_button">Save Changes</button>
+</form>
+{% endblock %}

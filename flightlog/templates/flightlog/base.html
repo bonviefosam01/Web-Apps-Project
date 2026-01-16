@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        {% load static %}
+        <title>FlightLog</title>
+        <link href = "{% static 'flightlog/css/flightlog.css' %}" rel="stylesheet" type = "text/css">
+    </head>
+    <body>
+        <div id="id_header_div">
+           <span id="id_site_name">FlightLog</span>
+           <span id="nav_links">{% block nav_links %}{% endblock %}</span> 
+        </div>
+        <div id="id_page_name">{% block page_name %}{% endblock %}</div>
+        <div class="content">{% block content %}{% endblock %}</div>
+    </body>
+</html>

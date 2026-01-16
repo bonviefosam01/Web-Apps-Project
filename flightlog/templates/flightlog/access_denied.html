@@ -1,0 +1,11 @@
+{% extends "flightlog/base.html" %}
+
+{% block page_name %}Access Denied{% endblock %}
+
+{% block content %}
+<div class="access-denied-container">
+    <h2>Access Denied</h2>
+    <p>You do not have permission to access this page.</p>
+    <a href="{% url 'main_menu' %}">Return to Main Menu</a>
+</div>
+{% endblock %}

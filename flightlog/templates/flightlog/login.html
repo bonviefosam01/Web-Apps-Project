@@ -1,0 +1,29 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+<div>
+    <a id="id_register_link" href="{% url 'create_profile' %}">Create New Profile</a>
+</div>
+{% endblock %}
+
+{% block page_name %}Login{% endblock %}
+
+{% block content %}
+<div class="login-container">
+    <form method="post" action="{% url 'login' %}">
+        {% csrf_token %}
+        {{ form.as_table }}
+
+        <button id="id_login_button" type="submit">Login</button>
+    </form>
+
+    <!-- OAuth login button -->
+    <div class="oauth-buttons" style="margin-top: 20px;">
+        <p>- OR -</p>
+        <a href="{% url 'social:begin' 'google-oauth2' %}" class="btn">
+            Login with Google
+        </a>
+    </div>
+
+</div>
+{% endblock %}

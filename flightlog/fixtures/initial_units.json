@@ -1,0 +1,16 @@
+[
+    {
+        "model": "flightlog.unit",
+        "pk": "WAYCB0",
+        "fields": {
+            "unit_name": "2-25 AHB, B Co"
+        }
+    },
+    {
+        "model": "flightlog.unit",
+        "pk": "WAYCA0",
+        "fields": {
+            "unit_name": "2-25 AHB, A Co"
+        }
+    }
+]

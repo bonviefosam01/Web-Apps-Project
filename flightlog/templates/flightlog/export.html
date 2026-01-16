@@ -1,0 +1,46 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+    <div>
+        <a id="id_back_link" href="{% url 'main_menu' %}">Main Menu</a>
+        <a id="id_nav_profile" href="{% url 'view_profile' %}">My Profile</a>
+        <a id="id_nav_logout">Logout</a>
+    </div>
+{% endblock %}
+
+{% block page_name %}Select Export Options:{% endblock %}
+
+{% block content %}
+<form method="post">
+    {% csrf_token %}
+
+    <fieldset>
+        <legend>Filter Flights</legend>
+
+            <label for="start_date">Start Date:</label>
+            <input type="date" id="start_date" name="start_date" required><br><br>
+
+            <label for="end_date">End Date:</label>
+            <input type="date" id="end_date" name="end_date" required><br><br>
+
+            <!-- Mission Type (Multi-Select) -->
+            
+            <select id="mission_types" name="mission_types" multiple>
+                <option value="NVG">NVG</option>
+                <option value="Day">Day</option>
+                <option value="Instruments">Instruments</option>
+                <option value="Night">Night</option>
+            </select> <br>
+            <small>(Hold Ctrl (Cmd on Mac) to select multiple)</small><br><br>
+
+            <!-- File Format Selection -->
+            <label for="file_format">Select File Format:</label>
+            <select id="file_format" name="file_format" required>
+                <option value="pdf">PDF</option>
+                <option value="csv">CSV</option>
+            </select>
+        </fieldset>
+
+        <button type="submit">Generate Log</button>
+    </form>
+{% endblock %}

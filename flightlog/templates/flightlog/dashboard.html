@@ -1,0 +1,22 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+    <div>
+        <a id="id_back_link" href="{% url 'main_menu' %}">Main Menu</a>
+        <a id="id_nav_profile" href="{% url 'view_profile' %}">My Profile</a>
+        <a id="id_nav_logout">Logout</a>
+    </div>
+{% endblock %}
+
+{% block page_name %}Analytic Dashboard{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <div class="stat-box">Statistic/Graph #1</div>
+    <div class="stat-box">Statistic/Graph #2</div>
+    <div class="stat-box">Statistic/Graph #3</div>
+    <div class="stat-box">Statistic/Graph #4</div>
+    <div class="stat-box">Statistic/Graph #5</div>
+    <div class="stat-box">Statistic/Graph #6</div>
+</div>
+{% endblock %}

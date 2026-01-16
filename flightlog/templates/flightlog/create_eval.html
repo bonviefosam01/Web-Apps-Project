@@ -1,0 +1,61 @@
+{% extends "flightlog/base.html" %}
+
+{% block nav_links %}
+    <div>
+        <a id="id_back_link" href="{% url 'main_menu' %}">Main Menu</a>
+        <a id="id_nav_profile" href="{% url 'view_profile' %}">My Profile</a>
+        <a id="id_nav_logout">Logout</a>
+    </div>
+{% endblock %}
+
+{% block page_name %}Create Evaluation Report{% endblock %}
+
+{% block content %}
+<form method="POST">
+    {% csrf_token %}
+    <!-- Evaluator (Text Input) -->
+    <div class="form-group">
+        <label for="evaluator">Evaluator:</label>
+        <input type="text" id="evaluator" name="evaluator" placeholder="Enter evaluator DODID" required>
+    </div>
+
+    <!-- Evaluated User (Text Input) -->
+    <div class="form-group">
+        <label for="evaluated_user">Evaluated User:</label>
+        <input type="text" id="evaluated_user" name="evaluated_user" placeholder="Enter evaluated SM DODID" required>
+    </div>
+
+    <!-- Flight Selection (Still a Dropdown) -->
+    <div class="form-group">
+        <label for="flight">Flight:</label>
+        <input type="text" id="flight" name="flight" placeholder="Enter flight ID" required>
+    </div>
+
+    <h3>Task Evaluations</h3>
+
+    <!-- Task Evaluation Entries -->
+    <div id="task-container">
+        <div class="task-evaluation">
+            <label>Requirement:</label>
+            <input type="text" name="requirement[]" placeholder="Enter requirement" required>
+
+            <label>Score:</label>
+            <select name="score[]" required>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+            </select>
+
+            <label>Comments:</label>
+            <textarea name="comments[]" placeholder="Enter comments"></textarea>
+        </div>
+    </div>
+
+    <!-- Button to Add More Tasks -->
+    <button type="button" id="add-task">Add Another Task</button>
+
+    <!-- Submit Button -->
+    <button type="submit">Submit Evaluation</button>
+</form>
+
+{% endblock %}
