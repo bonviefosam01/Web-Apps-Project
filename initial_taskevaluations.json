@@ -1,0 +1,102 @@
+[
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 1,
+    "fields": {
+      "evaluation": 1,
+      "requirement": "Pre-flight briefing",
+      "score": "A",
+      "comments": "Excellent briefing, thorough and concise."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 2,
+    "fields": {
+      "evaluation": 2,
+      "requirement": "Flight Planning",
+      "score": "B",
+      "comments": "Flight planning was solid but could have included more contingency plans."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 3,
+    "fields": {
+      "evaluation": 3,
+      "requirement": "Navigation",
+      "score": "A",
+      "comments": "Excellent navigation, stayed on course throughout the mission."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 4,
+    "fields": {
+      "evaluation": 4,
+      "requirement": "Communications",
+      "score": "C",
+      "comments": "Communication was somewhat unclear, especially in high-noise environments."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 5,
+    "fields": {
+      "evaluation": 5,
+      "requirement": "Aircraft Systems Knowledge",
+      "score": "B",
+      "comments": "Good knowledge but some minor issues with troubleshooting emergency procedures."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 6,
+    "fields": {
+      "evaluation": 6,
+      "requirement": "Landing Procedures",
+      "score": "A",
+      "comments": "Landing was smooth and well executed."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 7,
+    "fields": {
+      "evaluation": 7,
+      "requirement": "Mission Execution",
+      "score": "B",
+      "comments": "Mission execution was good, but could have been more aggressive in following up on intel."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 8,
+    "fields": {
+      "evaluation": 8,
+      "requirement": "Emergency Response",
+      "score": "C",
+      "comments": "Delayed response during simulated emergency, could be improved under pressure."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 9,
+    "fields": {
+      "evaluation": 9,
+      "requirement": "Flight Safety",
+      "score": "A",
+      "comments": "All safety protocols were followed to the letter."
+    }
+  },
+  {
+    "model": "flightlog.taskevaluation",
+    "pk": 10,
+    "fields": {
+      "evaluation": 10,
+      "requirement": "Crew Coordination",
+      "score": "B",
+      "comments": "Crew coordination was decent, but more synchronized efforts could have been achieved."
+    }
+  }
+]

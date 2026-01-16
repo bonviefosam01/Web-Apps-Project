@@ -1,0 +1,543 @@
+[
+  {
+    "model": "flightlog.flightleg",
+    "pk": 1,
+    "fields": {
+      "flight": 1,
+      "leg_num": 1,
+      "ser_num": "AC001",
+      "acft_mds": "UH-60",
+      "acft_org": 1,
+      "dep_airfield": "01XS",
+      "arr_airfield": "01XA",
+      "crew_member": 1,
+      "condition": "D",
+      "condition_hrs": 1.5,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 2,
+    "fields": {
+      "flight": 1,
+      "leg_num": 2,
+      "ser_num": "AC001",
+      "acft_mds": "UH-60",
+      "acft_org": 1,
+      "dep_airfield": "01XA",
+      "arr_airfield": "02CD",
+      "crew_member": 1,
+      "condition": "N",
+      "condition_hrs": 1.0,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 3,
+    "fields": {
+      "flight": 2,
+      "leg_num": 1,
+      "ser_num": "AC002",
+      "acft_mds": "UH-60",
+      "acft_org": 1,
+      "dep_airfield": "02IA",
+      "arr_airfield": "02ID",
+      "crew_member": 3,
+      "condition": "W",
+      "condition_hrs": 1.5,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 4,
+    "fields": {
+      "flight": 3,
+      "leg_num": 1,
+      "ser_num": "AC003",
+      "acft_mds": "AH-64",
+      "acft_org": 2,
+      "dep_airfield": "03IN",
+      "arr_airfield": "03IS",
+      "crew_member": 4,
+      "condition": "H",
+      "condition_hrs": 2.0,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 5,
+    "fields": {
+      "flight": 4,
+      "leg_num": 1,
+      "ser_num": "AC004",
+      "acft_mds": "UH-60",
+      "acft_org": 2,
+      "dep_airfield": "03KY",
+      "arr_airfield": "03LA",
+      "crew_member": 2,
+      "condition": "DS",
+      "condition_hrs": 1.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 6,
+    "fields": {
+      "flight": 5,
+      "leg_num": 1,
+      "ser_num": "AC005",
+      "acft_mds": "CH-47",
+      "acft_org": 3,
+      "dep_airfield": "03MI",
+      "arr_airfield": "03MN",
+      "crew_member": 6,
+      "condition": "NS",
+      "condition_hrs": 1.0,
+      "duty": "PI",
+      "seat": "F"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 7,
+    "fields": {
+      "flight": 6,
+      "leg_num": 1,
+      "ser_num": "AC006",
+      "acft_mds": "AH-64",
+      "acft_org": 3,
+      "dep_airfield": "03TT",
+      "arr_airfield": "03TX",
+      "crew_member": 6,
+      "condition": "D",
+      "condition_hrs": 2.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 8,
+    "fields": {
+      "flight": 7,
+      "leg_num": 1,
+      "ser_num": "AC007",
+      "acft_mds": "UH-60",
+      "acft_org": 7,
+      "dep_airfield": "04MI",
+      "arr_airfield": "04MN",
+      "crew_member": 8,
+      "condition": "N",
+      "condition_hrs": 1.5,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 9,
+    "fields": {
+      "flight": 8,
+      "leg_num": 1,
+      "ser_num": "AC008",
+      "acft_mds": "CH-47",
+      "acft_org": 6,
+      "dep_airfield": "04NJ",
+      "arr_airfield": "04PN",
+      "crew_member": 9,
+      "condition": "NG",
+      "condition_hrs": 1.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 10,
+    "fields": {
+      "flight": 9,
+      "leg_num": 1,
+      "ser_num": "AC009",
+      "acft_mds": "AH-64",
+      "acft_org": 2,
+      "dep_airfield": "00NY",
+      "arr_airfield": "00NJ",
+      "crew_member": 10,
+      "condition": "DS",
+      "condition_hrs": 1.0,
+      "duty": "PI",
+      "seat": "F"
+    }
+  },
+
+  {
+    "model": "flightlog.flightleg",
+    "pk": 11,
+    "fields": {
+      "flight": 10,
+      "leg_num": 1,
+      "ser_num": "AC010",
+      "acft_mds": "UH-60",
+      "acft_org": 1,
+      "dep_airfield": "01FL",
+      "arr_airfield": "01GA",
+      "crew_member": 3,
+      "condition": "D",
+      "condition_hrs": 2.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 12,
+    "fields": {
+      "flight": 11,
+      "leg_num": 1,
+      "ser_num": "AC011",
+      "acft_mds": "CH-47",
+      "acft_org": 2,
+      "dep_airfield": "01KS",
+      "arr_airfield": "01KY",
+      "crew_member": 10,
+      "condition": "N",
+      "condition_hrs": 1.0,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 13,
+    "fields": {
+      "flight": 12,
+      "leg_num": 1,
+      "ser_num": "AC012",
+      "acft_mds": "AH-64",
+      "acft_org": 2,
+      "dep_airfield": "01NJ",
+      "arr_airfield": "01NY",
+      "crew_member": 2,
+      "condition": "NG",
+      "condition_hrs": 1.5,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 14,
+    "fields": {
+      "flight": 13,
+      "leg_num": 1,
+      "ser_num": "AC013",
+      "acft_mds": "CH-47",
+      "acft_org": 3,
+      "dep_airfield": "01TA",
+      "arr_airfield": "01TN",
+      "crew_member": 6,
+      "condition": "DS",
+      "condition_hrs": 1.0,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 15,
+    "fields": {
+      "flight": 14,
+      "leg_num": 1,
+      "ser_num": "AC014",
+      "acft_mds": "UH-60",
+      "acft_org": 9,
+      "dep_airfield": "26KY",
+      "arr_airfield": "26LS",
+      "crew_member": 5,
+      "condition": "W",
+      "condition_hrs": 1.5,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 16,
+    "fields": {
+      "flight": 15,
+      "leg_num": 1,
+      "ser_num": "AC015",
+      "acft_mds": "AH-64",
+      "acft_org": 7,
+      "dep_airfield": "26TN",
+      "arr_airfield": "26TX",
+      "crew_member": 8,
+      "condition": "H",
+      "condition_hrs": 1.0,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 17,
+    "fields": {
+      "flight": 16,
+      "leg_num": 1,
+      "ser_num": "AC016",
+      "acft_mds": "UH-60",
+      "acft_org": 6,
+      "dep_airfield": "27IA",
+      "arr_airfield": "27IL",
+      "crew_member": 9,
+      "condition": "NS",
+      "condition_hrs": 1.0,
+      "duty": "PC",
+      "seat": "F"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 18,
+    "fields": {
+      "flight": 17,
+      "leg_num": 1,
+      "ser_num": "AC017",
+      "acft_mds": "CH-47",
+      "acft_org": 6,
+      "dep_airfield": "27KS",
+      "arr_airfield": "27LA",
+      "crew_member": 9,
+      "condition": "DS",
+      "condition_hrs": 2.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 19,
+    "fields": {
+      "flight": 18,
+      "leg_num": 1,
+      "ser_num": "AC018",
+      "acft_mds": "AH-64",
+      "acft_org": 7,
+      "dep_airfield": "27MO",
+      "arr_airfield": "27MS",
+      "crew_member": 8,
+      "condition": "W",
+      "condition_hrs": 1.5,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 20,
+    "fields": {
+      "flight": 19,
+      "leg_num": 1,
+      "ser_num": "AC019",
+      "acft_mds": "CH-47",
+      "acft_org": 8,
+      "dep_airfield": "28OH",
+      "arr_airfield": "28NY",
+      "crew_member": 7,
+      "condition": "D",
+      "condition_hrs": 1.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 21,
+    "fields": {
+      "flight": 20,
+      "leg_num": 1,
+      "ser_num": "AC020",
+      "acft_mds": "UH-60",
+      "acft_org": 9,
+      "dep_airfield": "28VA",
+      "arr_airfield": "28VT",
+      "crew_member": 5,
+      "condition": "NG",
+      "condition_hrs": 2.0,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 22,
+    "fields": {
+      "flight": 21,
+      "leg_num": 1,
+      "ser_num": "AC021",
+      "acft_mds": "CH-47",
+      "acft_org": 2,
+      "dep_airfield": "29AK",
+      "arr_airfield": "29AK",
+      "crew_member": 2,
+      "condition": "H",
+      "condition_hrs": 1.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 23,
+    "fields": {
+      "flight": 22,
+      "leg_num": 1,
+      "ser_num": "AC022",
+      "acft_mds": "AH-64",
+      "acft_org": 1,
+      "dep_airfield": "29II",
+      "arr_airfield": "29II",
+      "crew_member": 3,
+      "condition": "W",
+      "condition_hrs": 1.5,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 24,
+    "fields": {
+      "flight": 23,
+      "leg_num": 1,
+      "ser_num": "AC023",
+      "acft_mds": "CH-47",
+      "acft_org": 2,
+      "dep_airfield": "29JY",
+      "arr_airfield": "29MA",
+      "crew_member": 10,
+      "condition": "D",
+      "condition_hrs": 2.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 25,
+    "fields": {
+      "flight": 24,
+      "leg_num": 1,
+      "ser_num": "AC024",
+      "acft_mds": "UH-60",
+      "acft_org": 3,
+      "dep_airfield": "29PN",
+      "arr_airfield": "29SC",
+      "crew_member": 6,
+      "condition": "NG",
+      "condition_hrs": 1.5,
+      "duty": "PI",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 26,
+    "fields": {
+      "flight": 25,
+      "leg_num": 1,
+      "ser_num": "AC025",
+      "acft_mds": "UH-60",
+      "acft_org": 3,
+      "dep_airfield": "2AK2",
+      "arr_airfield": "2AK2",
+      "crew_member": 6,
+      "condition": "DS",
+      "condition_hrs": 1.0,
+      "duty": "PC",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 27,
+    "fields": {
+      "flight": 26,
+      "leg_num": 1,
+      "ser_num": "AC026",
+      "acft_mds": "CH-47",
+      "acft_org": 6,
+      "dep_airfield": "2AK3",
+      "arr_airfield": "2AK3",
+      "crew_member": 9,
+      "condition": "W",
+      "condition_hrs": 2.0,
+      "duty": "PI",
+      "seat": "F"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 28,
+    "fields": {
+      "flight": 27,
+      "leg_num": 1,
+      "ser_num": "AC027",
+      "acft_mds": "UH-60",
+      "acft_org": 7,
+      "dep_airfield": "2CA5",
+      "arr_airfield": "2CA5",
+      "crew_member": 8,
+      "condition": "NS",
+      "condition_hrs": 1.0,
+      "duty": "PC",
+      "seat": "R"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 29,
+    "fields": {
+      "flight": 28,
+      "leg_num": 1,
+      "ser_num": "AC028",
+      "acft_mds": "CH-47",
+      "acft_org": 9,
+      "dep_airfield": "2CA7",
+      "arr_airfield": "2CA7",
+      "crew_member": 5,
+      "condition": "D",
+      "condition_hrs": 1.0,
+      "duty": "PI",
+      "seat": "L"
+    }
+  },
+  {
+    "model": "flightlog.flightleg",
+    "pk": 30,
+    "fields": {
+      "flight": 28,
+      "leg_num": 2,
+      "ser_num": "AC028",
+      "acft_mds": "CH-47",
+      "acft_org": 9,
+      "dep_airfield": "2CA7",
+      "arr_airfield": "2CA9",
+      "crew_member": 5,
+      "condition": "D",
+      "condition_hrs": 1.0,
+      "duty": "PI",
+      "seat": "L"
+    }
+  }
+]  

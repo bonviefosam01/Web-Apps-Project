@@ -1,0 +1,152 @@
+[
+  {
+    "model": "flightlog.profile",
+    "pk": "1234567890",
+    "fields": {
+        "user": 1,
+        "dodid": "1234567890",
+        "dob": "1990-05-15",
+        "mos": "153A",
+        "flt_status": "NR",
+        "rank": "CW2",
+        "unit": "WAYCB0",
+        "component": "RA",
+        "role": "evaluator"
+    }
+  },
+  {
+    "model": "flightlog.profile",
+    "pk": "0987654321",
+    "fields": {
+        "user": 2,
+        "dodid": "0987654321",
+        "dob": "1985-12-20",
+        "mos": "15A",
+        "flt_status": "R",
+        "rank": "O3",
+        "unit": "WAYCA0",
+        "component": "RA",
+        "role": "admin"
+    }
+  },
+  {
+    "model": "flightlog.profile",
+    "pk": "1122334455",
+        "fields": {
+        "user": 3,
+        "dodid": "1122334455",
+        "dob": "1995-07-08",
+        "mos": "15W",
+        "flt_status": "UAS",
+        "rank": "CW3",
+        "unit": "WAYCB0",
+        "component": "R",
+        "role": "user"
+    }
+  },
+  {
+    "model": "flightlog.profile",
+    "pk": "2233445566",
+    "fields": {
+        "user": 4,
+        "dodid": "2233445566",
+        "dob": "1992-03-22",
+        "mos": "15A",
+        "flt_status": "R",
+        "rank": "O3",
+        "unit": "WAYCA0",
+        "component": "RA",
+        "role": "user"
+    }
+  },
+  {
+    "model": "flightlog.profile",
+    "pk": "3344556677",
+    "fields": {
+        "user": 5,
+        "dodid": "3344556677",
+        "dob": "2002-09-30",
+        "mos": "15A",
+        "flt_status": "R",
+        "rank": "O2",
+        "unit": "W101A0",
+        "component": "NG",
+        "role": "user"
+    }
+  },
+  {
+    "model": "flightlog.profile",
+    "pk": "4455667788",
+    "fields": {
+        "user": 6,
+        "dodid": "4455667788",
+        "dob": "1993-11-05",
+        "mos": "155A",
+        "flt_status": "R",
+        "rank": "CW3",
+        "unit": "WA1AA0",
+        "component": "RA",
+        "role": "user"
+    }
+  },
+  {
+    "model": "flightlog.profile",
+    "pk": "5566778899",
+    "fields": {
+        "user": 7,
+        "dodid": "5566778899",
+        "dob": "1998-06-14",
+        "mos": "15W",
+        "flt_status": "UAS",
+        "rank": "CW2",
+        "unit": "WAYGC0",
+        "component": "R",
+        "role": "evaluator"
+    }
+  },
+ {
+    "model": "flightlog.profile",
+    "pk": "6677889900",
+    "fields": {
+      "user": 8,
+      "dodid": "6677889900",
+      "dob": "1988-02-28",
+      "mos": "15A",
+      "flt_status": "R",
+      "rank": "O4",
+      "unit": "WAYGB0",
+      "component": "R",
+      "role": "user"
+    }
+  },
+  {
+    "model": "flightlog.profile",
+    "pk": "7788990011",
+    "fields": {
+      "user": 9,
+      "dodid": "7788990011",
+      "dob": "1987-04-12",
+      "mos": "153A",
+      "flt_status": "R",
+      "rank": "CW2",
+      "unit": "WAYGA0",
+      "component": "RA",
+      "role": "user"
+    }
+  },
+  {
+    "model": "flightlog.profile",
+    "pk": "8899001122",
+    "fields": {
+      "user": 10,
+      "dodid": "8899001122",
+      "dob": "1991-09-23",
+      "mos": "15A",
+      "flt_status": "NR",
+      "rank": "O2",
+      "unit": "WAYCA0",
+      "component": "NG",
+      "role": "user"
+    }
+  }
+]

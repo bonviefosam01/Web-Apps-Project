@@ -1,0 +1,333 @@
+[
+  {
+    "model": "flightlog.flight",
+    "pk": 1,
+    "fields": {
+      "flt_date": "2025-03-01",
+      "flt_start": "08:00:00",
+      "flt_end": "10:30:00",
+      "mission": 1,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 2,
+    "fields": {
+      "flt_date": "2025-03-01",
+      "flt_start": "12:00:00",
+      "flt_end": "15:00:00",
+      "mission": 2,
+      "flt_hrs": 3.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 3,
+    "fields": {
+      "flt_date": "2025-03-02",
+      "flt_start": "09:30:00",
+      "flt_end": "11:30:00",
+      "mission": 3,
+      "flt_hrs": 2.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 4,
+    "fields": {
+      "flt_date": "2025-03-02",
+      "flt_start": "13:00:00",
+      "flt_end": "16:00:00",
+      "mission": 4,
+      "flt_hrs": 3.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 5,
+    "fields": {
+      "flt_date": "2025-03-03",
+      "flt_start": "07:00:00",
+      "flt_end": "09:00:00",
+      "mission": 5,
+      "flt_hrs": 2.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 6,
+    "fields": {
+      "flt_date": "2025-03-03",
+      "flt_start": "10:30:00",
+      "flt_end": "12:00:00",
+      "mission": 1,
+      "flt_hrs": 1.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 7,
+    "fields": {
+      "flt_date": "2025-03-04",
+      "flt_start": "14:00:00",
+      "flt_end": "16:00:00",
+      "mission": 2,
+      "flt_hrs": 2.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 8,
+    "fields": {
+      "flt_date": "2025-03-04",
+      "flt_start": "17:00:00",
+      "flt_end": "19:30:00",
+      "mission": 3,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 9,
+    "fields": {
+      "flt_date": "2025-03-05",
+      "flt_start": "06:00:00",
+      "flt_end": "08:00:00",
+      "mission": 4,
+      "flt_hrs": 2.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 10,
+    "fields": {
+      "flt_date": "2025-03-05",
+      "flt_start": "09:00:00",
+      "flt_end": "11:30:00",
+      "mission": 5,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 11,
+    "fields": {
+      "flt_date": "2025-03-06",
+      "flt_start": "08:00:00",
+      "flt_end": "11:30:00",
+      "mission": 2,
+      "flt_hrs": 3.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 12,
+    "fields": {
+      "flt_date": "2025-03-06",
+      "flt_start": "12:00:00",
+      "flt_end": "14:00:00",
+      "mission": 4,
+      "flt_hrs": 2.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 13,
+    "fields": {
+      "flt_date": "2025-03-07",
+      "flt_start": "14:30:00",
+      "flt_end": "17:00:00",
+      "mission": 5,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 14,
+    "fields": {
+      "flt_date": "2025-03-08",
+      "flt_start": "07:30:00",
+      "flt_end": "09:30:00",
+      "mission": 1,
+      "flt_hrs": 2.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 15,
+    "fields": {
+      "flt_date": "2025-03-08",
+      "flt_start": "10:30:00",
+      "flt_end": "13:00:00",
+      "mission": 3,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 16,
+    "fields": {
+      "flt_date": "2025-03-09",
+      "flt_start": "11:00:00",
+      "flt_end": "13:30:00",
+      "mission": 4,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 17,
+    "fields": {
+      "flt_date": "2025-03-10",
+      "flt_start": "08:00:00",
+      "flt_end": "11:00:00",
+      "mission": 2,
+      "flt_hrs": 3.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 18,
+    "fields": {
+      "flt_date": "2025-03-11",
+      "flt_start": "16:30:00",
+      "flt_end": "19:00:00",
+      "mission": 5,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 19,
+    "fields": {
+      "flt_date": "2025-03-12",
+      "flt_start": "06:30:00",
+      "flt_end": "09:00:00",
+      "mission": 3,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 20,
+    "fields": {
+      "flt_date": "2025-03-12",
+      "flt_start": "10:00:00",
+      "flt_end": "13:00:00",
+      "mission": 4,
+      "flt_hrs": 3.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 21,
+    "fields": {
+      "flt_date": "2025-03-13",
+      "flt_start": "08:30:00",
+      "flt_end": "11:30:00",
+      "mission": 5,
+      "flt_hrs": 3.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 22,
+    "fields": {
+      "flt_date": "2025-03-14",
+      "flt_start": "14:30:00",
+      "flt_end": "17:00:00",
+      "mission": 1,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 23,
+    "fields": {
+      "flt_date": "2025-03-15",
+      "flt_start": "10:00:00",
+      "flt_end": "12:30:00",
+      "mission": 2,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 24,
+    "fields": {
+      "flt_date": "2025-03-15",
+      "flt_start": "13:00:00",
+      "flt_end": "16:00:00",
+      "mission": 3,
+      "flt_hrs": 3.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 25,
+    "fields": {
+      "flt_date": "2025-03-16",
+      "flt_start": "07:30:00",
+      "flt_end": "09:30:00",
+      "mission": 4,
+      "flt_hrs": 2.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 26,
+    "fields": {
+      "flt_date": "2025-03-16",
+      "flt_start": "11:00:00",
+      "flt_end": "13:30:00",
+      "mission": 5,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 27,
+    "fields": {
+      "flt_date": "2025-03-17",
+      "flt_start": "09:00:00",
+      "flt_end": "11:30:00",
+      "mission": 2,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 28,
+    "fields": {
+      "flt_date": "2025-03-17",
+      "flt_start": "14:00:00",
+      "flt_end": "16:00:00",
+      "mission": 3,
+      "flt_hrs": 2.0
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 29,
+    "fields": {
+      "flt_date": "2025-03-18",
+      "flt_start": "16:00:00",
+      "flt_end": "18:30:00",
+      "mission": 5,
+      "flt_hrs": 2.5
+    }
+  },
+  {
+    "model": "flightlog.flight",
+    "pk": 30,
+    "fields": {
+      "flt_date": "2025-03-18",
+      "flt_start": "19:00:00",
+      "flt_end": "21:00:00",
+      "mission": 1,
+      "flt_hrs": 2.0
+    }
+  }
+
+]
